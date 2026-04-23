@@ -1,0 +1,245 @@
+/* --------------------- */
+/* GENERAL BODY SETTINGS */
+/* --------------------- */
+body {
+    margin: 0;
+    padding: 0;
+    min-height: 100vh;
+
+    /* Background image + purple overlay */
+    background: 
+        linear-gradient(
+            rgba(75, 0, 130, 0.75),   /* purple overlay */
+            rgba(45, 0, 90, 0.75)
+        ),
+        url('bgschool.jpeg'); /* make sure the path is correct */
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+
+    font-family: 'Poppins', sans-serif;
+}
+
+/* --------------------- */
+/* QUIZ CONTAINER */
+/* --------------------- */
+.take-quiz-container {
+    max-width: 900px;
+    margin: 30px auto;
+    padding: 0 15px; /* responsive padding */
+    font-family: 'Segoe UI', sans-serif;
+    color: #f0f0ff;
+}
+
+/* Quiz title & description */
+.quiz-title {
+    font-size: 2rem;
+    color: #facc15;
+    text-align: center;
+    text-shadow: 1px 1px 8px rgba(0,0,0,0.4);
+    margin-bottom: 5px;
+}
+
+.quiz-desc {
+    text-align: center;
+    color: #d1c4fc;
+    margin-bottom: 20px;
+}
+
+/* --------------------- */
+/* TIMER BAR */
+/* --------------------- */
+.timer-bar {
+    position: relative;
+    background: #3a0f70;
+    border-radius: 12px;
+    height: 25px;
+    margin: 15px 0;
+    overflow: hidden;
+}
+
+.timer-bar span {
+    position: absolute;
+    left: 10px;
+    top: 2px;
+    font-weight: bold;
+    z-index: 2;
+}
+
+.timer-fill {
+    position: absolute;
+    left: 0;
+    top: 0;
+    height: 100%;
+    background: linear-gradient(90deg, #facc15, #ffeb3b);
+    width: 0%;
+    transition: width 1s linear;
+    z-index: 1;
+}
+
+/* --------------------- */
+/* QUESTION CARD */
+/* --------------------- */
+.question-card {
+    background: linear-gradient(135deg, #2c0340, #3a0f70);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.4);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.question-card:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+/* --------------------- */
+/* CHOICES & INPUTS */
+/* --------------------- */
+.choice-label {
+    display: block;
+    margin: 8px 0;
+    padding: 8px 12px;
+    background: #f0f0ff1a;
+    border-radius: 12px;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+.choice-label:hover {
+    background: #facc151a;
+}
+
+input[type="text"], textarea {
+    width: 100%;
+    padding: 12px;
+    margin-top: 8px;
+    border-radius: 12px;
+    border: none;
+    background: #f0f0ff1a;
+    color: #f0f0ff;
+    font-size: 14px;
+}
+
+/* --------------------- */
+/* BUTTONS */
+/* --------------------- */
+.submit-btn, .celebrate-btn {
+    display: block;
+    width: 100%;
+    padding: 16px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(135deg,#16a34a,#4ade80);
+    color: #fff;
+    transition: 0.3s;
+}
+
+.submit-btn:hover, .celebrate-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 15px #16a34a;
+}
+
+/* --------------------- */
+/* ANIMATION */
+/* --------------------- */
+.animate-card {
+    animation: slideFade 0.6s ease forwards;
+    opacity: 0;
+}
+
+@keyframes slideFade {
+    from { opacity: 0; transform: translateY(20px);}
+    to { opacity: 1; transform: translateY(0);}
+}
+
+/* --------------------- */
+/* SUCCESS CARD */
+/* --------------------- */
+.success-card {
+    background: linear-gradient(135deg, #facc15, #ffeb3b);
+    color: #000;
+    text-align: center;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.5);
+}
+
+.submit-btn, .celebrate-btn {
+    display: inline-block;
+    width: 100%;
+    padding: 16px;
+    margin-top: 20px;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(135deg,#7c3aed,#c084fc); /* Purple gradient */
+    color: #fff;
+    box-shadow: 0 5px 15px rgba(124, 58, 237,0.4);
+    transition: 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.submit-btn:hover, .celebrate-btn:hover {
+    transform: translateY(-3px) scale(1.03);
+    box-shadow: 0 8px 20px rgba(124, 58, 237,0.6);
+}
+/* --------------------- */
+/* RESPONSIVE BREAKPOINTS */
+/* --------------------- */
+@media (max-width: 768px) {
+    .take-quiz-container {
+        margin: 20px 15px;
+    }
+
+    .quiz-title {
+        font-size: 1.6rem;
+    }
+
+    .quiz-desc {
+        font-size: 14px;
+    }
+
+    .question-card {
+        padding: 15px;
+    }
+
+    input[type="text"], textarea {
+        font-size: 13px;
+    }
+
+    .submit-btn, .celebrate-btn {
+        font-size: 16px;
+        padding: 14px;
+    }
+}
+
+@media (max-width: 480px) {
+    .quiz-title {
+        font-size: 1.4rem;
+    }
+
+    .question-card {
+        padding: 12px;
+    }
+
+    input[type="text"], textarea {
+        font-size: 12px;
+        padding: 10px;
+    }
+
+    .submit-btn, .celebrate-btn {
+        font-size: 14px;
+        padding: 12px;
+    }
+}

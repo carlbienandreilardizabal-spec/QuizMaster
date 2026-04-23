@@ -1,0 +1,104 @@
+body {
+    margin:0;
+    font-family:"Segoe UI",sans-serif;
+    background: linear-gradient(145deg,#000000,#2c0340);
+    color: #f0f0ff;
+}
+.leaderboard-container {
+    max-width: 900px;
+    margin: 20px auto;
+    padding: 20px;
+    background: linear-gradient(135deg,#3a0f70,#2c0340);
+    border-radius: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    color: #f0f0ff;
+}
+
+.current-user {
+    border: 2px solid #22c55e;
+    box-shadow: 0 0 15px #22c55e88;
+    transform: scale(1.02);
+}
+
+.privacy-btn {
+    background: #6366f1;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 8px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.privacy-btn:hover {
+    background: #4f46e5;
+    transform: scale(1.05);
+}
+
+.leaderboard-container h2 {
+    text-align: center;
+    font-size: 28px;
+    color: #facc15;
+    margin-bottom: 25px;
+}
+
+.leaderboard-list {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.leaderboard-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 15px 20px;
+    background: linear-gradient(135deg,#2c0340,#3a0f70);
+    border-radius: 12px;
+    box-shadow: 0 5px 15px rgba(0,0,0,0.3);
+    font-size: 18px;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.leaderboard-item:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.leaderboard-item .rank {
+    font-weight: bold;
+    margin-right: 15px;
+}
+
+.leaderboard-item .name {
+    flex: 1;
+}
+
+.leaderboard-item .points {
+    font-weight: bold;
+}
+
+/* Top 3 ranks */
+.rank-gold {
+    background: linear-gradient(135deg, #c2a500, #d4ac0b);
+    color: #2c0340;
+}
+
+.rank-silver {
+    background: linear-gradient(135deg, #C0C0C0, #d4d4d8);
+    color: #2c0340;
+}
+
+.rank-bronze {
+    background: linear-gradient(135deg, #CD7F32, #f59e0b);
+    color: #2c0340;
+}
+
+/* Responsive */
+@media (max-width: 600px) {
+    .leaderboard-item {
+        flex-direction: column;
+        gap: 5px;
+        text-align: center;
+    }
+}

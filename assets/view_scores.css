@@ -1,0 +1,203 @@
+/* view_scores.css */
+
+/* General Body */
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: linear-gradient(145deg, #2c0340, #5e2ea6); /* Keep the purple gradient */
+    color: #f0f0ff;
+    margin: 0;
+    padding: 0;
+}
+
+/* Container */
+.container {
+    max-width: 950px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+/* Headings */
+.container h2 {
+    text-align: center;
+    color: #facc15;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 5px rgba(0,0,0,0.3);
+}
+
+.container h3 {
+    color: #facc15;
+    margin-bottom: 15px;
+    margin-top: 30px;
+}
+
+/* Summary Table */
+.summary-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 30px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.summary-table th, .summary-table td {
+    padding: 12px 15px;
+    text-align: center;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
+
+.summary-table th {
+    background: #7c3aed;
+    color: #fff;
+    font-weight: 600;
+}
+
+.summary-table tr:nth-child(even) {
+    background: rgba(255,255,255,0.08);
+}
+
+.summary-table tr:hover {
+    background: rgba(255,255,255,0.15);
+    transition: 0.3s;
+}
+
+/* Student Result Cards */
+.student-result {
+    background: linear-gradient(135deg, #3a0f70, #2c0340);
+    padding: 20px;
+    border-radius: 20px;
+    margin-bottom: 20px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+    transition: transform 0.2s;
+}
+
+.student-result:hover {
+    transform: scale(1.02);
+}
+
+.result-header {
+    cursor: pointer;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    align-items: center;
+    font-weight: 500;
+    font-size: 16px;
+}
+
+/* Answers Container */
+.answers-container {
+    margin-top: 15px;
+}
+
+/* Individual Answer Card */
+.answer-card {
+    background: rgba(240,240,255,0.12);
+    padding: 15px;
+    border-radius: 15px;
+    margin-bottom: 15px;
+}
+
+/* Update Score Form */
+.update-score-form {
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+
+.update-score-form input {
+    flex: 1;
+    padding: 8px;
+    border-radius: 10px;
+    border: none;
+    background: rgba(240,240,255,0.2);
+    color: #f0f0ff;
+}
+
+.update-score-form input::placeholder {
+    color: #d1c4fc;
+}
+
+.update-score-form button {
+    padding: 8px 16px;
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.update-score-form button:hover {
+    background: #0f8735;
+}
+
+/* Back Button */
+.back-btn {
+    background: #f87171;
+    padding: 12px 30px;
+    border-radius: 12px;
+    color: white;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: 0.3s;
+    display: block;
+    margin: 30px auto 0;
+}
+
+.back-btn:hover {
+    background: #dc2626;
+    transform: scale(1.03);
+}
+
+/* Success Message */
+.card.success {
+    background: #d1fae5;
+    color: #065f46;
+    text-align: center;
+    font-weight: bold;
+    padding: 15px;
+    border-radius: 12px;
+    margin-bottom: 20px;
+}
+
+/* Toggle Answers Button */
+.toggle-answers-btn {
+    background: #6366f1;
+    border: none;
+    color: white;
+    padding: 6px 12px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.toggle-answers-btn:hover {
+    background: #4f46e5;
+    transform: scale(1.05);
+}
+
+/* Search Input */
+#searchStudent {
+    width: 100%;
+    padding: 10px;
+    border-radius: 12px;
+    border: none;
+    font-size: 16px;
+    background: rgba(255,255,255,0.1);
+    color: #f0f0ff;
+    margin-bottom: 20px;
+}
+
+#searchStudent::placeholder {
+    color: #d1c4fc;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    .result-header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+}
